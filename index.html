@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KodoPortfolio — Orchestrate at Scale</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        .text-gradient-white {
+            background: linear-gradient(135deg, #ffffff 40%, #94a3b8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .text-gradient-blue {
+            background: linear-gradient(135deg, #60a5fa 0%, #2563eb 60%, #1d4ed8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-[#030712] text-[#f8fafc] antialiased overflow-x-hidden">
+
+    <!-- Navigation -->
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-[#030712]/70 border-b border-slate-900">
+        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="#" class="text-xl font-bold tracking-tight text-white flex items-center gap-2">
+                <span class="w-3 h-3 rounded-sm bg-blue-600 rotate-45"></span>
+                KodoPortfolio<span class="text-blue-500">.</span>
+            </a>
+            <nav class="hidden md:flex space-x-8 text-xs font-medium text-slate-400">
+                <a href="#vision" class="hover:text-white transition-colors">Vision</a>
+                <a href="#engine" class="hover:text-white transition-colors">The Engine</a>
+                <a href="#metrics" class="hover:text-white transition-colors">Metrics</a>
+            </nav>
+            <div>
+                <a href="#onboard" class="bg-blue-600 text-white text-xs font-semibold px-4 py-2 rounded-full hover:bg-blue-500 transition-all shadow-lg shadow-blue-600/20">
+                    Request Demo
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="vision" class="relative min-h-[90vh] flex flex-col items-center justify-center text-center px-6 border-b border-slate-950">
+            <div class="max-w-4xl mx-auto space-y-6">
+                <span class="inline-flex items-center gap-1.5 py-1 px-3 rounded-full text-xs font-medium bg-slate-900 text-blue-400 border border-slate-800">
+                    <span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>
+                    Now Deploying: Enterprise V2
+                </span>
+                <h1 class="text-5xl md:text-8xl font-black tracking-tight text-gradient-white leading-[1.05] pb-2">
+                    Absolute alignment.<br>
+                    Predictive velocity.
+                </h1>
+                <p class="max-w-2xl mx-auto text-lg md:text-xl text-slate-400 font-normal tracking-wide leading-relaxed">
+                    Stop reacting to latency. KodoPortfolio synthesizes cross-functional initiatives, resource allocations, and roadmap telemetry into a singular, high-fidelity digital control plane.
+                </p>
+                <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-6">
+                    <a href="#onboard" class="w-full sm:w-auto text-center bg-white text-slate-950 font-bold px-7 py-3.5 rounded-full text-sm hover:bg-slate-200 transition-all">
+                        Orchestrate Your Enterprise
+                    </a>
+                    <a href="#engine" class="group text-sm font-semibold text-blue-400 hover:text-blue-300 flex items-center gap-1">
+                        See the architecture 
+                        <span class="transform group-hover:translate-x-1 transition-transform">→</span>
+                    </a>
+                </div>
+            </div>
+            <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[250px] bg-blue-600/15 blur-[140px] rounded-full pointer-events-none"></div>
+        </section>
+
+        <!-- Fixed Feature Layout (Clean 2-Column Scrolling Without Float/Clipping) -->
+        <section id="engine" class="max-w-6xl mx-auto px-6 py-24 md:py-40">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-24 items-start">
+                
+                <!-- Left Title Content: Stationary block that moves naturally with the page layout -->
+                <div class="lg:col-span-5">
+                    <p class="text-xs font-bold uppercase tracking-widest text-blue-500 mb-3">Operational Framework</p>
+                    <h2 class="text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">
+                        Designed for <br>delivery.
+                    </h2>
+                    <p class="mt-4 text-slate-400 text-sm max-w-sm">
+                        Built explicitly to bridge the delta between high-level executive strategy and day-to-day engineering execution.
+                    </p>
+                </div>
+                
+                <!-- Right Features Content -->
+                <div class="lg:col-span-7 space-y-16">
+                    <div class="p-6 bg-slate-950/40 rounded-2xl border border-slate-900/60 backdrop-blur-sm">
+                        <h3 class="text-xl font-bold text-slate-100 mb-2">Dynamic Resource Topology</h3>
+                        <p class="text-slate-400 leading-relaxed text-sm">
+                            Map human capital, virtual allocations, and departmental capacity in real-time. Eliminate bottleneck friction points before dependencies lock up your release cycle.
+                        </p>
+                    </div>
+                    
+                    <div class="p-6 bg-slate-950/40 rounded-2xl border border-slate-900/60 backdrop-blur-sm">
+                        <h3 class="text-xl font-bold text-slate-100 mb-2">Synchronous Roadmap Telemetry</h3>
+                        <p class="text-slate-400 leading-relaxed text-sm">
+                            A multi-layered epic and milestone matrix that scales linearly. As engineering sprints update, portfolio health vectors recalculate instantly to protect commitments.
+                        </p>
+                    </div>
+                    
+                    <div class="p-6 bg-slate-950/40 rounded-2xl border border-slate-900/60 backdrop-blur-sm">
+                        <h3 class="text-xl font-bold text-slate-100 mb-2">Automated Governance Matrices</h3>
+                        <p class="text-slate-400 leading-relaxed text-sm">
+                            Enforce zero-drift compliance across distributed software ecosystems. Smart-contracting milestones ensure deployment gates pass standard thresholds automatically.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Metrics Display -->
+        <section id="metrics" class="bg-slate-950 border-y border-slate-900 py-24 md:py-32">
+            <div class="max-w-6xl mx-auto px-6 text-center">
+                <p class="text-xs font-bold uppercase tracking-widest text-blue-500 mb-4">Macro Impact Scale</p>
+                <h2 class="text-3xl md:text-6xl font-black tracking-tight text-white max-w-4xl mx-auto mb-16 leading-tight">
+                    Uncompromising output for modern product organizations.
+                </h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+                    <div class="space-y-2 border-t border-slate-900 pt-6 md:border-t-0 md:pt-0">
+                        <p class="text-5xl md:text-7xl font-black tracking-tight text-gradient-blue">38%</p>
+                        <p class="text-xs font-bold text-slate-400 uppercase tracking-wider mt-2">Acceleration in Time-to-Market</p>
+                    </div>
+                    <div class="space-y-2 border-t border-slate-900 pt-6 md:border-t-0 md:pt-0">
+                        <p class="text-5xl md:text-7xl font-black tracking-tight text-gradient-blue">0%</p>
+                        <p class="text-xs font-bold text-slate-400 uppercase tracking-wider mt-2">Dependency Blind Spots</p>
+                    </div>
+                    <div class="space-y-2 border-t border-slate-900 pt-6 md:border-t-0 md:pt-0">
+                        <p class="text-5xl md:text-7xl font-black tracking-tight text-gradient-blue">14x</p>
+                        <p class="text-xs font-bold text-slate-400 uppercase tracking-wider mt-2">Granular Allocation Visibility</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Call to Action -->
+        <section id="onboard" class="max-w-4xl mx-auto px-6 py-24 md:py-40 text-center space-y-8">
+            <h2 class="text-4xl md:text-7xl font-black tracking-tight text-white">
+                Own your delivery.<br>Scale the platform.
+            </h2>
+            <p class="max-w-xl mx-auto text-slate-400 text-base md:text-lg">
+                Achieve predictable execution models. Deploy KodoPortfolio across your product lines and transform operational chaos into architectural certainty.
+            </p>
+            <div class="pt-4">
+                <button class="bg-blue-600 text-white font-bold text-sm px-8 py-4 rounded-full hover:bg-blue-500 transition-all shadow-xl shadow-blue-600/20 cursor-pointer">
+                    Initiate Onboarding Protocol
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#030712] text-slate-600 text-xs py-12 border-t border-slate-950">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+            <p>&copy; 2026 KodoPortfolio Global Inc. All programmatic telemetry metrics modeled on enterprise environments.</p>
+            <div class="flex space-x-6">
+                <a href="#" class="hover:text-slate-400 transition-colors">Data Privacy</a>
+                <a href="#" class="hover:text-slate-400 transition-colors">Architecture Terms</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
